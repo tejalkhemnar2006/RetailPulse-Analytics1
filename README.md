@@ -51,3 +51,6 @@ To run the RetailPulse dashboard on your local machine for development or testin
 ```bash
 git clone [https://github.com/23h51a05b4/RetailPulse-Analytics.git](https://github.com/23h51a05b4/RetailPulse-Analytics.git)
 cd RetailPulse-Analytics
+## Live Demo
+
+https://retailpulse-analytics1-8cpvhr4zs2rppvpr3rvhh7.streamlit.app
